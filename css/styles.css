@@ -157,3 +157,187 @@ tfoot td {
     background-color: rgb(215, 215, 215);
     letter-spacing: 4px;
 }
+
+/* ===== FORMULARIOS (hoja de inscripción y cuestionario del club) ===== */
+
+/* Los dos formularios: letra con serifa como en el ejemplo, texto a la izquierda y letra pequeña */
+.inscripcion, .club {
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    text-align: left;
+}
+
+/* Separación entre el primer formulario y el segundo */
+.club {
+    margin-top: 40px;
+}
+
+/* ----- Formulario 1: hoja de inscripción ----- */
+
+/* Título del primer formulario: centrado, en mayúsculas y con letra tipo cómic */
+.inscripcion h2 {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 18px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Cuadros del primer formulario: borde gris fino, espacio por dentro y por fuera */
+.inscripcion fieldset {
+    border: 1px solid rgb(150, 150, 150);
+    padding: 10px 12px;
+    margin-bottom: 6px;
+}
+
+/* Cuadro de datos personales: fondo azul clarito */
+.datos {
+    background-color: rgb(196, 218, 236);
+}
+
+/* Cuadro de forma de acceso: fondo lila clarito */
+.acceso {
+    background-color: rgb(220, 208, 236);
+}
+
+/* Cuadro de documentos adjuntados: fondo verde clarito */
+.documentos {
+    background-color: rgb(196, 228, 204);
+}
+
+/* Títulos de los cuadros: una cajita blanca con borde, pequeña, arriba a la izquierda */
+.inscripcion h3 {
+    display: table;
+    font-size: 13px;
+    font-weight: normal;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 0, 0);
+    padding: 0 4px;
+    margin-bottom: 8px;
+}
+
+/* Campos de datos personales: tres por fila, cada uno con su espacio */
+.datos p {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    margin: 4px 0;
+}
+
+/* Nombre de cada campo: encima de la caja donde se escribe */
+.datos label {
+    display: block;
+}
+
+/* Cajas de escribir y desplegable de datos personales: casi todo el ancho del hueco */
+.datos input, .datos select {
+    width: 90%;
+}
+
+/* El campo de la dirección es más ancho (ocupa dos huecos) */
+.datos .ancho {
+    width: 62%;
+}
+
+/* Líneas de la forma de acceso: poco espacio entre ellas */
+.acceso p {
+    margin: 3px 0;
+}
+
+/* Opciones que van dentro de "Directo": se mueven un poco a la derecha */
+.acceso .sub {
+    margin-left: 30px;
+}
+
+/* Documentos adjuntados: uno al lado del otro */
+.documentos p {
+    display: inline-block;
+    margin: 4px 20px 4px 0;
+}
+
+/* Botones de enviar y limpiar (de los dos formularios): centrados abajo */
+.botones {
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* ----- Formulario 2: cuestionario del club ----- */
+
+/* Título del segundo formulario: cursiva, marrón y con sombra naranja */
+.club h2 {
+    font-style: italic;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(110, 70, 15);
+    text-shadow: 2px 2px 3px rgb(247, 189, 92);
+    margin-bottom: 15px;
+}
+
+/* Cuadros del club: sin borde, esquinas redondeadas arriba a la izquierda y abajo a la derecha, y sombra naranja */
+.club fieldset {
+    border: none;
+    border-radius: 40px 0 40px 0;
+    padding: 15px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 10px rgb(247, 189, 92);
+}
+
+/* Cuadro de datos personales del club: fondo verde salvia */
+.club-datos {
+    background-color: rgb(170, 210, 190);
+}
+
+/* Cuadro de otra información: fondo verde muy claro */
+.club-info {
+    background-color: rgb(210, 232, 200);
+}
+
+/* Títulos de los cuadros del club: a la derecha y en cursiva */
+.club h3 {
+    text-align: right;
+    font-style: italic;
+    font-size: 13px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+/* Líneas del cuestionario: con espacio entre ellas */
+.club p {
+    margin: 8px 0;
+}
+
+/* Nombre de cada dato: en negrita, pegado a la derecha dentro de una columna */
+.etiqueta {
+    display: inline-block;
+    width: 190px;
+    text-align: right;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+/* Preguntas del segundo cuadro: en negrita */
+.pregunta {
+    font-weight: bold;
+}
+
+/* Cajas largas (nombre y domicilio) */
+.largo {
+    width: 60%;
+}
+
+/* Cuadro de texto grande de la explicación */
+.club textarea {
+    width: 90%;
+}
+
+/* Botones del club: marrones, redondos y con letras blancas en negrita */
+.club button {
+    background-color: rgb(107, 81, 42);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    width: 200px;
+    padding: 8px;
+    margin: 0 6px;
+}
