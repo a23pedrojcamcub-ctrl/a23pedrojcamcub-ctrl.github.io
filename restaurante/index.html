@@ -2,72 +2,78 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El Rincón de Pedro</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Página principal de El Rincón de Pedro, restaurante con recetas de cocina tradicional.">
     <meta name="keywords" content="restaurante, recetas, cocina, tortilla de patatas, gazpacho, paella">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-
-<header>
-    <h1>El Rincón de Pedro</h1>
-    <p>Cocina de siempre, a mano de los mejores chefs</p>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
-<p><a href="../index.html">Volver al menú principal</a></p>
-
 <nav>
-    <a href="index.html">Inicio</a>
-    <a href="horario.html">Horario</a>
-    <a href="reserva.html">Reserva</a>
-    <a href="contacto.html">Contacto</a>
-    <a href="resena.html">Reseña</a>
-    <a href="tortillapatatas.html">Tortilla de Patatas</a>
-    <a href="gazpacho.html">Gazpacho Andaluz</a>
-    <a href="paella.html">Paella Valenciana</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a class="activo" href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    
-    <section>
+    <!-- Imagen y presentación del local -->
+    <section class="local">
         <h2>Nuestro local</h2>
-        <img src="img/restaurante.jpg" alt="Fachada del restaurante El Rincón de Pedro">
-        <p>
-            Llevamos más de veinte años sirviendo comida casera en el mismo
-            barrio. En esta web queremos compartir contigo algunas de las
-            recetas de nuestra carta, para que también puedas prepararlas
-            en casa.
-        </p>
+        <img class="foto-local" src="img/restaurante.jpg" alt="Fachada del restaurante El Rincón de Pedro">
+        <p>Llevamos más de veinte años sirviendo comida casera en el mismo barrio. En esta web queremos compartir contigo algunas de las recetas de nuestra carta, para que también puedas prepararlas en casa.</p>
     </section>
 
-   
-    <section>
+    <!-- Menú con las recetas disponibles -->
+    <section class="carta">
         <h2>Nuestras recetas</h2>
 
-        <article>
-            <h3><a href="tortillapatatas.html">Tortilla de Patatas</a></h3>
-            <p>El clásico de nuestra carta, con patata y cebolla confitada.</p>
-        </article>
+        <div class="platos">
+            <article class="plato">
+                <img class="miniatura" src="img/tortilla.jpg" alt="Tortilla de patatas recién hecha">
+                <h3>Tortilla de Patatas</h3>
+                <p>El clásico de nuestra carta, con patata y cebolla confitada.</p>
+                <a class="boton" href="tortillapatatas.html">Ver receta<span class="material-symbols-outlined">arrow_forward</span></a>
+            </article>
 
-        <article>
-            <h3><a href="gazpacho.html">Gazpacho Andaluz</a></h3>
-            <p>Sopa fría de tomate, perfecta para los días de calor.</p>
-        </article>
+            <article class="plato">
+                <img class="miniatura" src="img/gazpacho.jpg" alt="Gazpacho andaluz con picatostes">
+                <h3>Gazpacho Andaluz</h3>
+                <p>Sopa fría de tomate, perfecta para los días de calor.</p>
+                <a class="boton" href="gazpacho.html">Ver receta<span class="material-symbols-outlined">arrow_forward</span></a>
+            </article>
 
-        <article>
-            <h3><a href="paella.html">Paella Valenciana</a></h3>
-            <p>Arroz con pollo, conejo y verduras, cocinado en paellera.</p>
-        </article>
-
+            <article class="plato">
+                <img class="miniatura" src="img/paella.jpg" alt="Paella valenciana en un plato">
+                <h3>Paella Valenciana</h3>
+                <p>Arroz con pollo, conejo y verduras, cocinado en paellera.</p>
+                <a class="boton" href="paella.html">Ver receta<span class="material-symbols-outlined">arrow_forward</span></a>
+            </article>
+        </div>
     </section>
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>

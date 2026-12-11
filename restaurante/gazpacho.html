@@ -2,67 +2,85 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gazpacho Andaluz</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Receta del Gazpacho Andaluz de El Rincón de Pedro, con ingredientes y elaboración paso a paso.">
     <meta name="keywords" content="gazpacho, receta, ingredientes, elaboración">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>El Rincón de Pedro</h1>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
 <nav>
-    <a href="index.html">Inicio</a>
-    <a href="tortillapatatas.html">Tortilla de Patatas</a>
-    <a href="gazpacho.html">Gazpacho Andaluz</a>
-    <a href="paella.html">Paella Valenciana</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a class="activo" href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    <article>
-        
+    <article class="receta">
+        <!-- Nombre de la receta -->
         <h2>Gazpacho Andaluz</h2>
 
-        
-        <img src="img/gazpacho.jpg" alt="Vaso de gazpacho andaluz recién hecho">
+        <!-- Imagen de la receta elaborada -->
+        <img class="foto-receta" src="img/gazpacho.jpg" alt="Vaso de gazpacho andaluz recién hecho">
 
-        
-        <h3>Ingredientes</h3>
-        <ul>
-            <li>1 kg de tomates maduros</li>
-            <li>1 pimiento verde</li>
-            <li>1 pepino</li>
-            <li>1 diente de ajo</li>
-            <li>Aceite de oliva virgen extra</li>
-            <li>Vinagre de vino</li>
-            <li>Sal</li>
-            <li>Pan duro (opcional)</li>
-        </ul>
+        <div class="columnas">
+            <!-- Lista de ingredientes, sin orden -->
+            <section class="caja">
+                <h3>Ingredientes</h3>
+                <ul>
+                    <li>1 kg de tomates maduros</li>
+                    <li>1 pimiento verde</li>
+                    <li>1 pepino</li>
+                    <li>1 diente de ajo</li>
+                    <li>Aceite de oliva virgen extra</li>
+                    <li>Vinagre de vino</li>
+                    <li>Sal</li>
+                    <li>Pan duro (opcional)</li>
+                </ul>
+            </section>
 
-        
-        <h3>Elaboración</h3>
-        <ol>
-            <li>Lavar y trocear todas las verduras.</li>
-            <li>Poner las verduras en la batidora junto con el ajo y el pan.</li>
-            <li>Añadir el aceite, el vinagre y la sal.</li>
-            <li>Triturar hasta conseguir una textura fina.</li>
-            <li>Colar si se desea una textura más suave y enfriar en la nevera antes de servir.</li>
-        </ol>
+            <!-- Lista de pasos, con orden -->
+            <section class="caja">
+                <h3>Elaboración</h3>
+                <ol>
+                    <li>Lavar y trocear todas las verduras.</li>
+                    <li>Poner las verduras en la batidora junto con el ajo y el pan.</li>
+                    <li>Añadir el aceite, el vinagre y la sal.</li>
+                    <li>Triturar hasta conseguir una textura fina.</li>
+                    <li>Colar si se desea una textura más suave y enfriar en la nevera antes de servir.</li>
+                </ol>
+            </section>
+        </div>
 
-        
-        <p>
-            <a href="pdf/gazpacho.pdf" download>Descargar receta en PDF</a>
+        <!-- Descarga de la receta en PDF -->
+        <p class="descarga">
+            <a class="boton" href="pdf/gazpacho.pdf" download><span class="material-symbols-outlined">picture_as_pdf</span>Descargar receta en PDF</a>
         </p>
     </article>
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>

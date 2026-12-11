@@ -1,0 +1,495 @@
+/* ==========================================================
+   styles.css - Estilos del restaurante El Rincón de Pedro
+   Paleta cálida: chocolate, crema, terracota, azafrán, oliva y arena
+   Fuentes de Google Fonts: Playfair Display (títulos) y Lato (texto)
+   Iconos de Google Fonts: Material Symbols
+   ========================================================== */
+
+/* 1. RESETEO: quito márgenes y rellenos del navegador y hago que el ancho incluya el relleno y el borde */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. VARIABLES DE COLOR: la paleta en hexadecimal, RGB y OKLCH (se usan con var(--nombre)) */
+:root {
+    --chocolate: rgb(59, 36, 24);
+    --crema: #FBF4E6;
+    --blanco-calido: #FFFDF8;
+    --terracota: oklch(52% 0.13 45);
+    --terracota-claro: oklch(88% 0.06 55);
+    --azafran: #E3A32B;
+    --oliva: rgb(98, 112, 58);
+    --arena: #F0E0C2;
+    --borde: #D9C9A8;
+    --letra-titulos: "Playfair Display", Georgia, serif;
+    --letra-texto: "Lato", Arial, sans-serif;
+}
+
+/* 3. CUERPO: fuente de Google, colores base y estructura en columna para que el pie quede siempre abajo */
+body {
+    font-family: var(--letra-texto);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--chocolate);
+    background-color: var(--crema);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 4. TÍTULOS: todos con la fuente elegante de Google Fonts */
+h1, h2, h3 {
+    font-family: var(--letra-titulos);
+    line-height: 1.2;
+}
+
+/* 5. IMÁGENES: nunca se salen de su caja y se muestran como bloque */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* 6. ICONOS DE GOOGLE (Material Symbols): tamaño relativo a la letra que tienen al lado */
+.material-symbols-outlined {
+    font-size: 1.3em;
+    vertical-align: middle;
+}
+
+/* 7. ENLACES NORMALES: verde oliva y en negrita */
+a {
+    color: var(--oliva);
+    font-weight: 700;
+}
+
+/* 8. CLASE FRANJA: formato común de la cabecera y el pie (fondo chocolate, letras crema, texto centrado) */
+.franja {
+    background-color: var(--chocolate);
+    color: var(--crema);
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+/* 9. CABECERA: línea dorada debajo y un poco más de aire arriba */
+header.franja {
+    border-bottom: 0.3rem solid var(--azafran);
+    padding-top: 2rem;
+}
+
+/* 10. PIE DE PÁGINA: línea dorada arriba y se empuja al final de la pantalla */
+footer.franja {
+    border-top: 0.3rem solid var(--azafran);
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+/* 11. ID DEL NOMBRE DEL RESTAURANTE: grande, centrado y con el icono al lado */
+#nombre-restaurante {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    font-size: 2.6rem;
+    letter-spacing: 0.05em;
+}
+
+/* 12. LEMA DEL RESTAURANTE: cursiva dorada debajo del nombre */
+.lema {
+    margin-top: 0.4rem;
+    color: var(--azafran);
+    font-style: italic;
+    letter-spacing: 0.05em;
+}
+
+/* 13. MENÚ: barra centrada que se queda fijada arriba al hacer scroll */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.4rem 1rem;
+    background-color: #FFF8EC;
+    border-bottom: 0.1rem solid var(--borde);
+    box-shadow: 0 0.2rem 0.6rem rgb(59 36 24 / 10%);
+}
+
+/* 14. ENLACES DEL MENÚ: sin subrayado, en una sola línea, con el icono y una línea transparente que se colorea al pasar el ratón */
+nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0.6em 0.9em;
+    color: var(--chocolate);
+    font-size: 0.95rem;
+    white-space: nowrap;
+    text-decoration: none;
+    border-bottom: 0.2rem solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+/* 15. ENLACE DEL MENÚ AL PASAR EL RATÓN: se pone verde oliva con línea dorada */
+nav a:hover {
+    color: var(--oliva);
+    border-bottom-color: var(--azafran);
+}
+
+/* 16. ENLACE DE LA PÁGINA ACTUAL: terracota con línea terracota */
+nav a.activo {
+    color: var(--terracota);
+    border-bottom-color: var(--terracota);
+}
+
+/* 17. ENLACE "MENÚ PRINCIPAL": más fino y separado del resto con una raya */
+nav a.volver {
+    font-weight: 400;
+    margin-right: 0.5rem;
+    padding-right: 1em;
+    border-right: 0.1rem solid var(--borde);
+}
+
+/* 18. CONTENIDO PRINCIPAL (modelo de cajas): tarjeta centrada con margin, padding y border */
+main {
+    width: calc(100% - 2rem);
+    max-width: 62rem;
+    margin: 2.5rem auto;
+    padding: 2rem;
+    border: 0.1rem solid var(--borde);
+    border-radius: 1rem;
+    background-color: var(--blanco-calido);
+    box-shadow: 0 0.5rem 1.5rem rgb(59 36 24 / 8%);
+}
+
+/* 19. TÍTULOS DE PÁGINA Y DE SECCIÓN: terracota, grandes y centrados */
+main h2 {
+    font-size: 1.9rem;
+    color: var(--terracota);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* 20. RAYITA DORADA debajo de cada título de página */
+main h2::after {
+    content: "";
+    display: block;
+    width: 4rem;
+    height: 0.25rem;
+    margin: 0.6rem auto 0;
+    background-color: var(--azafran);
+    border-radius: 0.2rem;
+}
+
+/* 21. BOTONES Y ENLACES-BOTÓN: pastilla terracota con letras crema */
+.boton, button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+    padding: 0.7em 1.4em;
+    border: none;
+    border-radius: 2rem;
+    background-color: var(--terracota);
+    color: var(--crema);
+    font-family: var(--letra-texto);
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* 22. BOTONES AL PASAR EL RATÓN: cambian a verde oliva */
+.boton:hover, button:hover {
+    background-color: var(--oliva);
+    color: var(--crema);
+}
+
+/* ---------- PÁGINA DE INICIO ---------- */
+
+/* 23. SECCIONES DE LA PORTADA: todo el texto centrado */
+.local, .carta {
+    text-align: center;
+}
+
+/* 24. FOTO DEL LOCAL: centrada, con esquinas redondeadas y sombra */
+.foto-local {
+    width: 100%;
+    max-width: 42rem;
+    margin: 0 auto;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.5rem 1.2rem rgb(59 36 24 / 20%);
+}
+
+/* 25. TEXTO DE PRESENTACIÓN: ancho limitado para que se lea cómodo */
+.local p {
+    max-width: 40rem;
+    margin: 1.25rem auto 0;
+}
+
+/* 26. SECCIÓN DE RECETAS: separada de la foto del local */
+.carta {
+    margin-top: 3rem;
+}
+
+/* 27. REJILLA DE PLATOS: tarjetas en columnas que se adaptan al ancho disponible */
+.platos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1.5rem;
+}
+
+/* 28. TARJETA DE CADA PLATO: caja crema con borde y esquinas redondeadas */
+.plato {
+    background-color: var(--crema);
+    border: 0.1rem solid var(--borde);
+    border-radius: 1rem;
+    padding: 1.25rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* 29. TARJETA AL PASAR EL RATÓN: se levanta un poco y aparece una sombra */
+.plato:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 0.6rem 1.2rem rgb(59 36 24 / 18%);
+}
+
+/* 30. FOTO PEQUEÑA DEL PLATO: mismo tamaño para las tres, recortada para que no se deforme */
+.miniatura {
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    margin-bottom: 0.9rem;
+}
+
+/* 31. NOMBRE DEL PLATO EN LA TARJETA */
+.plato h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+}
+
+/* 32. DESCRIPCIÓN DEL PLATO EN LA TARJETA */
+.plato p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+/* ---------- PÁGINAS DE RECETAS ---------- */
+
+/* 33. ARTÍCULO DE LA RECETA: centrado y con un ancho máximo para que se lea bien */
+.receta {
+    max-width: 56rem;
+    margin: 0 auto;
+}
+
+/* 34. FOTO DE LA RECETA: centrada, grande y con sombra */
+.foto-receta {
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1.2rem rgb(59 36 24 / 20%);
+}
+
+/* 35. DOS COLUMNAS: ingredientes (más estrecha) y elaboración (más ancha) */
+.columnas {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 1.5rem;
+}
+
+/* 36. CAJAS DE INGREDIENTES Y ELABORACIÓN: fondo crema con una franja terracota a la izquierda */
+.caja {
+    background-color: var(--crema);
+    border: 0.1rem solid var(--borde);
+    border-left: 0.4rem solid var(--terracota);
+    border-radius: 0.75rem;
+    padding: 1.25rem 1.5rem;
+}
+
+/* 37. TÍTULO DE CADA CAJA */
+.caja h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+}
+
+/* 38. LISTAS NO ORDENADAS (ingredientes): viñeta cuadrada en vez del círculo por defecto */
+ul {
+    list-style-type: square;
+    padding-left: 1.4rem;
+}
+
+/* 39. LISTAS ORDENADAS (pasos): el reseteo quitó la sangría, la devuelvo */
+ol {
+    padding-left: 1.6rem;
+}
+
+/* 40. ELEMENTOS DE LAS LISTAS: separados entre sí */
+li {
+    margin-bottom: 0.45rem;
+}
+
+/* 41. VIÑETAS Y NÚMEROS DE LAS LISTAS: de color terracota */
+li::marker {
+    color: var(--terracota);
+    font-weight: 700;
+}
+
+/* 42. ZONA DEL BOTÓN DE DESCARGA: centrada y separada */
+.descarga {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* ---------- HORARIO DEL RESTAURANTE ---------- */
+
+/* 43. TABLA DEL HORARIO: centrada, bordes juntos y texto centrado */
+.horario {
+    width: 100%;
+    max-width: 42rem;
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* 44. TÍTULO DE LA TABLA (caption): en la fuente de títulos y color oliva */
+.horario caption {
+    padding-bottom: 0.75rem;
+    font-family: var(--letra-titulos);
+    font-size: 1.2rem;
+    color: var(--oliva);
+}
+
+/* 45. CELDAS DE LA TABLA: espacio por dentro y una línea fina debajo */
+.horario th, .horario td {
+    padding: 0.85em 1em;
+    border-bottom: 0.1rem solid var(--borde);
+}
+
+/* 46. CABECERA DE LA TABLA: fondo terracota y letras crema */
+.horario thead th {
+    background-color: var(--terracota);
+    color: var(--crema);
+    font-family: var(--letra-titulos);
+    letter-spacing: 0.04em;
+}
+
+/* 47. FILAS IMPARES: color crema */
+.horario tbody tr:nth-child(odd) {
+    background-color: var(--crema);
+}
+
+/* 48. FILAS PARES: color arena */
+.horario tbody tr:nth-child(even) {
+    background-color: var(--arena);
+}
+
+/* 49. FILAS AL PASAR EL RATÓN (hover): se iluminan en terracota claro */
+.horario tbody tr:hover {
+    background-color: var(--terracota-claro);
+}
+
+/* 50. FILAS DE LA TABLA: el cambio de color se hace suave */
+.horario tbody tr {
+    transition: background-color 0.2s;
+}
+
+/* 51. COLUMNA DE LOS DÍAS: en negrita */
+.horario tbody td:first-child {
+    font-weight: 700;
+}
+
+/* 52. DÍA CERRADO (descanso del personal): letra gris en cursiva */
+.horario tbody tr.cerrado td {
+    font-style: italic;
+    color: rgb(120, 98, 86);
+}
+
+/* 53. PIE DE LA TABLA: franja chocolate con la nota del descanso */
+.horario tfoot td {
+    background-color: var(--chocolate);
+    color: var(--crema);
+    font-style: italic;
+    border-bottom: none;
+}
+
+/* ---------- FORMULARIOS (reserva, contacto y reseña) ---------- */
+
+/* 54. FORMULARIO: columna centrada y de ancho limitado */
+.formulario {
+    max-width: 32rem;
+    margin: 0 auto;
+}
+
+/* 55. CADA CAMPO DEL FORMULARIO: separado del siguiente */
+.formulario p {
+    margin-bottom: 1.1rem;
+}
+
+/* 56. NOMBRE DE CADA CAMPO (label): encima de la caja y en negrita */
+.formulario label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 700;
+}
+
+/* 57. CAJAS DE ESCRIBIR, DESPLEGABLES Y TEXTO GRANDE: ancho completo, borde suave y esquinas redondeadas */
+.formulario input, .formulario select, .formulario textarea {
+    width: 100%;
+    padding: 0.7em 0.9em;
+    border: 0.1rem solid var(--borde);
+    border-radius: 0.5rem;
+    background-color: #FFFFFF;
+    font-family: var(--letra-texto);
+    font-size: 1rem;
+    color: var(--chocolate);
+}
+
+/* 58. TEXTO GRANDE: solo se puede estirar hacia abajo */
+.formulario textarea {
+    resize: vertical;
+}
+
+/* 59. CAMPO ACTIVO (focus): borde terracota y un halo suave en OKLCH */
+.formulario input:focus, .formulario select:focus, .formulario textarea:focus {
+    outline: none;
+    border-color: var(--terracota);
+    box-shadow: 0 0 0 0.2rem oklch(52% 0.13 45 / 25%);
+}
+
+/* 60. ZONA DEL BOTÓN DE ENVIAR: centrada y separada de los campos */
+.formulario .enviar {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+/* 61. AVISO DE PRIVACIDAD: letra pequeña y centrada */
+.formulario .aviso {
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* ---------- PANTALLAS PEQUEÑAS ---------- */
+
+/* 62. MÓVILES Y PANTALLAS ESTRECHAS: ajustes para que todo se vea bien */
+@media (max-width: 40rem) {
+
+    /* 63. Las recetas pasan a una sola columna */
+    .columnas {
+        grid-template-columns: 1fr;
+    }
+
+    /* 64. La tarjeta principal usa menos relleno */
+    main {
+        padding: 1.25rem;
+    }
+
+    /* 65. El nombre del restaurante se hace más pequeño */
+    #nombre-restaurante {
+        font-size: 1.9rem;
+    }
+}

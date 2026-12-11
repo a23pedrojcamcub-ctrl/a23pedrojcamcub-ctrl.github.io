@@ -2,27 +2,43 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Horario - El Rincón de Pedro</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Horario de apertura de El Rincón de Pedro, de lunes a domingo, con servicio de mañana y de tarde.">
     <meta name="keywords" content="horario, restaurante, apertura, mañana, tarde, descanso">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>Horario del restaurante</h1>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
 <nav>
-    <a href="index.html">Volver al inicio del restaurante</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a class="activo" href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    <br>
+    <h2>Horario del restaurante</h2>
 
-    <table border="1">
+    <table class="horario">
+        <caption>Servicio de mañana y de tarde, de lunes a domingo</caption>
         <thead>
             <tr>
                 <th>Día</th>
@@ -31,41 +47,41 @@
             </tr>
         </thead>
         <tbody>
-            <tr>
-                <td>Lunes</td>
-                <td>Cerrado</td>
-                <td>Cerrado</td>
-            </tr>
-            <tr>
-                <td>Martes</td>
-                <td>12:30 - 16:00</td>
-                <td>20:00 - 23:30</td>
-            </tr>
-            <tr>
-                <td>Miércoles</td>
-                <td>12:30 - 16:00</td>
-                <td>20:00 - 23:30</td>
-            </tr>
-            <tr>
-                <td>Jueves</td>
-                <td>12:30 - 16:00</td>
-                <td>20:00 - 23:30</td>
-            </tr>
-            <tr>
-                <td>Viernes</td>
-                <td>12:30 - 16:00</td>
-                <td>20:00 - 00:00</td>
-            </tr>
-            <tr>
-                <td>Sábado</td>
-                <td>12:30 - 16:30</td>
-                <td>20:00 - 00:00</td>
-            </tr>
-            <tr>
-                <td>Domingo</td>
-                <td>12:30 - 16:30</td>
-                <td>20:00 - 23:00</td>
-            </tr>
+                <tr class="cerrado">
+                    <td>Lunes</td>
+                    <td>Cerrado</td>
+                    <td>Cerrado</td>
+                </tr>
+                <tr>
+                    <td>Martes</td>
+                    <td>12:30 - 16:00</td>
+                    <td>20:00 - 23:30</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>12:30 - 16:00</td>
+                    <td>20:00 - 23:30</td>
+                </tr>
+                <tr>
+                    <td>Jueves</td>
+                    <td>12:30 - 16:00</td>
+                    <td>20:00 - 23:30</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td>12:30 - 16:00</td>
+                    <td>20:00 - 00:00</td>
+                </tr>
+                <tr>
+                    <td>Sábado</td>
+                    <td>12:30 - 16:30</td>
+                    <td>20:00 - 00:00</td>
+                </tr>
+                <tr>
+                    <td>Domingo</td>
+                    <td>12:30 - 16:30</td>
+                    <td>20:00 - 23:00</td>
+                </tr>
         </tbody>
         <tfoot>
             <tr>
@@ -76,8 +92,8 @@
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>

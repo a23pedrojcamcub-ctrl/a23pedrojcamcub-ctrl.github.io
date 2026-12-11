@@ -2,44 +2,57 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reserva - El Rincón de Pedro</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Formulario para reservar mesa en El Rincón de Pedro: nombre, número de clientes, contacto, fecha y hora.">
     <meta name="keywords" content="reserva, mesa, restaurante, formulario, fecha, hora">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>El Rincón de Pedro</h1>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
 <nav>
-    <a href="index.html">Volver al inicio del restaurante</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a class="activo" href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    <br>
-
     <h2>Haz una reserva</h2>
 
-    <form action="#" method="post">
-        <p><label for="res-nombre">Su nombre:</label> <input type="text" id="res-nombre" name="nombre" required></p>
-        <p><label for="res-clientes">Número de clientes:</label> <input type="number" id="res-clientes" name="clientes" min="1" max="20" required></p>
-        <p><label for="res-email">Su correo electrónico:</label> <input type="email" id="res-email" name="email" placeholder="correo@ejemplo.com" required></p>
-        <p><label for="res-telefono">Su teléfono:</label> <input type="tel" id="res-telefono" name="telefono" placeholder="600123456" required></p>
-        <p><label for="res-fecha">Fecha de la reserva:</label> <input type="date" id="res-fecha" name="fecha" required></p>
-        <p><label for="res-hora">Hora de la reserva:</label> <input type="time" id="res-hora" name="hora" required></p>
-        <p><label for="res-mensaje">Su mensaje:</label> <input type="text" id="res-mensaje" name="mensaje"></p>
-        <p><button type="submit">Solicitar reserva</button></p>
-        <p>Si desea saber cómo protegemos sus datos, consulte nuestra <a href="#">Política de privacidad</a></p>
-    </form>
+    <form class="formulario" action="#" method="post">
+            <p><label for="res-nombre">Su nombre:</label> <input type="text" id="res-nombre" name="nombre" required></p>
+            <p><label for="res-clientes">Número de clientes:</label> <input type="number" id="res-clientes" name="clientes" min="1" max="20" required></p>
+            <p><label for="res-email">Su correo electrónico:</label> <input type="email" id="res-email" name="email" placeholder="correo@ejemplo.com" required></p>
+            <p><label for="res-telefono">Su teléfono:</label> <input type="tel" id="res-telefono" name="telefono" placeholder="600123456" required></p>
+            <p><label for="res-fecha">Fecha de la reserva:</label> <input type="date" id="res-fecha" name="fecha" required></p>
+            <p><label for="res-hora">Hora de la reserva:</label> <input type="time" id="res-hora" name="hora" required></p>
+            <p><label for="res-mensaje">Su mensaje:</label> <input type="text" id="res-mensaje" name="mensaje"></p>
+            <p class="enviar"><button type="submit">Solicitar reserva</button></p>
+            <p class="aviso">Si desea saber cómo protegemos sus datos, consulte nuestra <a href="#">Política de privacidad</a></p>
+        </form>
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>

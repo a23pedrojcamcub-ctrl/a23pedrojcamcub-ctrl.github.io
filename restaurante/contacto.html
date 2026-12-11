@@ -2,44 +2,57 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto - El Rincón de Pedro</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Formulario de contacto con El Rincón de Pedro: envíanos tu mensaje, consulta o sugerencia.">
     <meta name="keywords" content="contacto, mensaje, restaurante, formulario, consulta">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>El Rincón de Pedro</h1>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
 <nav>
-    <a href="index.html">Volver al inicio del restaurante</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a class="activo" href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    <br>
-
     <h2>Envíenos su mensaje</h2>
 
-    <form action="#" method="post">
-        <p><label for="con-nombre">Su nombre:</label> <input type="text" id="con-nombre" name="nombre" required></p>
-        <p><label for="con-email">Su correo electrónico:</label> <input type="email" id="con-email" name="email" placeholder="correo@ejemplo.com" required></p>
-        <p><label for="con-telefono">Su teléfono:</label> <input type="tel" id="con-telefono" name="telefono" placeholder="600123456"></p>
-        <p><label for="con-asunto">Asunto:</label> <input type="text" id="con-asunto" name="asunto" required></p>
-        <p>
-            <label for="con-mensaje">Su mensaje (máximo 500 caracteres):</label><br>
-            <textarea id="con-mensaje" name="mensaje" rows="8" cols="50" maxlength="500" required></textarea>
-        </p>
-        <p><button type="submit">Enviar</button></p>
-    </form>
+    <form class="formulario" action="#" method="post">
+            <p><label for="con-nombre">Su nombre:</label> <input type="text" id="con-nombre" name="nombre" required></p>
+            <p><label for="con-email">Su correo electrónico:</label> <input type="email" id="con-email" name="email" placeholder="correo@ejemplo.com" required></p>
+            <p><label for="con-telefono">Su teléfono:</label> <input type="tel" id="con-telefono" name="telefono" placeholder="600123456"></p>
+            <p><label for="con-asunto">Asunto:</label> <input type="text" id="con-asunto" name="asunto" required></p>
+            <p>
+                <label for="con-mensaje">Su mensaje (máximo 500 caracteres):</label>
+                <textarea id="con-mensaje" name="mensaje" rows="8" maxlength="500" required></textarea>
+            </p>
+            <p class="enviar"><button type="submit">Enviar</button></p>
+        </form>
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>

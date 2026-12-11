@@ -2,71 +2,89 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Paella Valenciana</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Receta de la Paella Valenciana de El Rincón de Pedro, con ingredientes y elaboración paso a paso.">
     <meta name="keywords" content="paella valenciana, receta, ingredientes, elaboración">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>El Rincón de Pedro</h1>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
 <nav>
-    <a href="index.html">Inicio</a>
-    <a href="tortillapatatas.html">Tortilla de Patatas</a>
-    <a href="gazpacho.html">Gazpacho Andaluz</a>
-    <a href="paella.html">Paella Valenciana</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a class="activo" href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    <article>
-       
+    <article class="receta">
+        <!-- Nombre de la receta -->
         <h2>Paella Valenciana</h2>
 
-        
-        <img src="img/paella.jpg" alt="Paella valenciana recién hecha en la paellera">
+        <!-- Imagen de la receta elaborada -->
+        <img class="foto-receta" src="img/paella.jpg" alt="Paella valenciana recién hecha en la paellera">
 
-        
-        <h3>Ingredientes</h3>
-        <ul>
-            <li>400 g de arroz</li>
-            <li>1 pollo troceado</li>
-            <li>200 g de conejo troceado</li>
-            <li>150 g de judía verde plana</li>
-            <li>100 g de garrofón</li>
-            <li>2 tomates maduros rallados</li>
-            <li>Aceite de oliva virgen extra</li>
-            <li>Azafrán</li>
-            <li>Pimentón dulce</li>
-            <li>Sal</li>
-            <li>Agua o caldo</li>
-        </ul>
+        <div class="columnas">
+            <!-- Lista de ingredientes, sin orden -->
+            <section class="caja">
+                <h3>Ingredientes</h3>
+                <ul>
+                    <li>400 g de arroz</li>
+                    <li>1 pollo troceado</li>
+                    <li>200 g de conejo troceado</li>
+                    <li>150 g de judía verde plana</li>
+                    <li>100 g de garrofón</li>
+                    <li>2 tomates maduros rallados</li>
+                    <li>Aceite de oliva virgen extra</li>
+                    <li>Azafrán</li>
+                    <li>Pimentón dulce</li>
+                    <li>Sal</li>
+                    <li>Agua o caldo</li>
+                </ul>
+            </section>
 
-        
-        <h3>Elaboración</h3>
-        <ol>
-            <li>Calentar el aceite en la paellera y dorar el pollo y el conejo.</li>
-            <li>Añadir la judía verde y el garrofón y sofreír unos minutos.</li>
-            <li>Incorporar el tomate rallado y el pimentón, sofreír sin que se queme.</li>
-            <li>Añadir el agua o el caldo, el azafrán y la sal, y dejar cocer unos 20 minutos.</li>
-            <li>Echar el arroz repartido de forma uniforme y cocer a fuego medio unos 18-20 minutos sin remover.</li>
-            <li>Dejar reposar unos minutos fuera del fuego antes de servir.</li>
-        </ol>
+            <!-- Lista de pasos, con orden -->
+            <section class="caja">
+                <h3>Elaboración</h3>
+                <ol>
+                    <li>Calentar el aceite en la paellera y dorar el pollo y el conejo.</li>
+                    <li>Añadir la judía verde y el garrofón y sofreír unos minutos.</li>
+                    <li>Incorporar el tomate rallado y el pimentón, sofreír sin que se queme.</li>
+                    <li>Añadir el agua o el caldo, el azafrán y la sal, y dejar cocer unos 20 minutos.</li>
+                    <li>Echar el arroz repartido de forma uniforme y cocer a fuego medio unos 18-20 minutos sin remover.</li>
+                    <li>Dejar reposar unos minutos fuera del fuego antes de servir.</li>
+                </ol>
+            </section>
+        </div>
 
-        
-        <p>
-            <a href="pdf/paella.pdf" download>Descargar receta en PDF</a>
+        <!-- Descarga de la receta en PDF -->
+        <p class="descarga">
+            <a class="boton" href="pdf/paella.pdf" download><span class="material-symbols-outlined">picture_as_pdf</span>Descargar receta en PDF</a>
         </p>
     </article>
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>

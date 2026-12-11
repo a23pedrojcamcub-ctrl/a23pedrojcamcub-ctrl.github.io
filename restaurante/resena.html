@@ -2,50 +2,63 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reseña de un plato - El Rincón de Pedro</title>
     <meta name="author" content="Pedro Camacho Cubero">
     <meta name="description" content="Formulario para escribir una reseña de un plato de El Rincón de Pedro: tortilla de patatas, gazpacho o paella.">
     <meta name="keywords" content="reseña, plato, opinión, restaurante, formulario, tortilla, gazpacho, paella">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>El Rincón de Pedro</h1>
+<header class="franja">
+    <h1 id="nombre-restaurante"><span class="material-symbols-outlined">restaurant</span>El Rincón de Pedro</h1>
+    <p class="lema">Cocina de siempre, a mano de los mejores chefs</p>
 </header>
 
 <nav>
-    <a href="index.html">Volver al inicio del restaurante</a>
+    <a class="volver" href="../index.html"><span class="material-symbols-outlined">arrow_back</span>Menú principal</a>
+    <a href="index.html"><span class="material-symbols-outlined">home</span>Inicio</a>
+    <a href="horario.html"><span class="material-symbols-outlined">schedule</span>Horario</a>
+    <a href="tortillapatatas.html"><span class="material-symbols-outlined">egg_alt</span>Tortilla</a>
+    <a href="gazpacho.html"><span class="material-symbols-outlined">soup_kitchen</span>Gazpacho</a>
+    <a href="paella.html"><span class="material-symbols-outlined">rice_bowl</span>Paella</a>
+    <a href="reserva.html"><span class="material-symbols-outlined">event_available</span>Reserva</a>
+    <a href="contacto.html"><span class="material-symbols-outlined">mail</span>Contacto</a>
+    <a class="activo" href="resena.html"><span class="material-symbols-outlined">rate_review</span>Reseña</a>
 </nav>
 
 <main>
 
-    <br>
-
     <h2>Reseña de un plato</h2>
 
-    <form action="#" method="post">
-        <p>
-            <label for="res-plato">Plato:</label>
-            <select id="res-plato" name="plato" required>
-                <option value="">Elige un plato</option>
-                <option value="tortilla">Tortilla de Patatas</option>
-                <option value="gazpacho">Gazpacho Andaluz</option>
-                <option value="paella">Paella Valenciana</option>
-            </select>
-        </p>
-        <p><label for="res-nombre">Nombre:</label> <input type="text" id="res-nombre" name="nombre" required></p>
-        <p>
-            <label for="res-resena">Reseña del plato:</label><br>
-            <textarea id="res-resena" name="resena" rows="6" cols="50" required></textarea>
-        </p>
-        <p><button type="submit">Enviar reseña</button></p>
-    </form>
+    <form class="formulario" action="#" method="post">
+            <p>
+                <label for="res-plato">Plato:</label>
+                <select id="res-plato" name="plato" required>
+                    <option value="">Elige un plato</option>
+                    <option value="tortilla">Tortilla de Patatas</option>
+                    <option value="gazpacho">Gazpacho Andaluz</option>
+                    <option value="paella">Paella Valenciana</option>
+                </select>
+            </p>
+            <p><label for="res-nombre">Nombre:</label> <input type="text" id="res-nombre" name="nombre" required></p>
+            <p>
+                <label for="res-resena">Reseña del plato:</label>
+                <textarea id="res-resena" name="resena" rows="6" required></textarea>
+            </p>
+            <p class="enviar"><button type="submit">Enviar reseña</button></p>
+        </form>
 
 </main>
 
-<footer>
-    © 2026 El Rincón de Pedro
+<footer class="franja">
+    <p>© 2026 El Rincón de Pedro</p>
 </footer>
 
 </body>
