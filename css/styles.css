@@ -6,11 +6,15 @@
     padding: 0;
 }
 
-/* Cuerpo de la página: letra Arial, fondo verde clarito y texto oscuro */
+/* Cuerpo de la página: letra Arial, fondo verde clarito y texto oscuro.
+   Lo pongo en columna y con la altura de la pantalla para que el pie quede abajo del todo */
 body {
     font-family: Arial, sans-serif;
     background-color: oklch(96% 0.025 175);
     color: rgb(40, 40, 40);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 /* Clase franja: la uso en el header y en el footer, fondo verde y letras blancas */
@@ -65,9 +69,10 @@ main img {
     margin-top: 15px;
 }
 
-/* Pie de página: letra pequeña */
+/* Pie de página: letra pequeña y pegado abajo del todo de la pantalla */
 footer {
     font-size: 14px;
+    margin-top: auto;
 }
 
 /* ===== HORARIO DE CLASE ===== */
